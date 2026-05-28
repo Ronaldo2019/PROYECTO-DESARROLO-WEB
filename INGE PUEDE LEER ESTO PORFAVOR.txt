@@ -1,0 +1,3 @@
+Tenemos un pequeño problema de logica, como el index quedo como la pagina principal
+al iniciar el poryecto lo que inicia es el Index como tal
+y no el login, debido a una mala normalizacion en los archivos..

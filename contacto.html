@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Tienda de Moda y Calzado</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="estilo1.css">
+    <link rel="icon" href="img/1162456.png" type="image/png">
+</head>
+<body>
+    <header>
+        <div class="header-superior">
+            <h1>Atención al Cliente - Tienda de Moda</h1>
+            <div id="reloj"></div> </div>
+        
+        <nav class="menu-navegacion">
+            <ul>
+                <li><a href="index.php">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li> 
+                <li><a href="contacto.html" class="activo">Contacto</a></li>
+                <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+                <li><a href="login.html">Cerrar Sesión</a></li>
+            </ul>
+        </nav>
+        <button id="btnTema" class="btn-tema">Cambiar a Modo Oscuro</button>
+    </header>
+
+    <main class="contenedor-principal">
+        <section class="seccion-info text-center">
+            <h2>¡Queremos escucharte!</h2>
+            <p>¿Tienes dudas sobre tallas de ropa, disponibilidad de ropa de mujer o de Hombre?
+                 Llena el siguiente formulario y nuestro equipo te responderá lo 
+                 más pronto posible.👇</p>
+        </section>
+
+        <div class="contenedor-formulario">
+            <form action="#" method="POST" id="formContacto">
+                
+                <div class="fila-formulario">
+                    <div class="grupo-input">
+                        <label for="nombre">Nombre completo:</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej. irvin hernandez" required>
+                    </div>
+                    <div class="grupo-input">
+                        <label for="correo">Correo electrónico:</label>
+                        <input type="email" id="correo" name="correo" placeholder="pascual@correo.com" required>
+                    </div>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="asunto">Asunto (Ej. Consulta de tallas, Devoluciones):</label>
+                    <input type="text" id="asunto" name="asunto" required>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="mensaje">Tu mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe aquí tu consulta detallada..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
